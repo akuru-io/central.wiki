@@ -1,4 +1,4 @@
-# fontlet-install
+# `fontlet-install`
 
 Install a font.
 
