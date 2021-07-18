@@ -1,20 +1,20 @@
-# `fontlet-install`
+# `akuru-install`
 
 Install a font.
 
 ## SYNOPSIS
 
 ```
-fontlet install [<@foundry>/]<name>
-fontlet install [<@foundry>/]<name>@<tag>
-fontlet install [<@foundry>/]<name>@<version>
-fontlet install <git-host>:<git-user>/<repo-name>
-fontlet install <git repo url>
-fontlet install <tarball file>
-fontlet install <tarball url>
-fontlet install <folder>
+akuru install [<@foundry>/]<name>
+akuru install [<@foundry>/]<name>@<tag>
+akuru install [<@foundry>/]<name>@<version>
+akuru install <git-host>:<git-user>/<repo-name>
+akuru install <git repo url>
+akuru install <tarball file>
+akuru install <tarball url>
+akuru install <folder>
 
-alias: fontlet i
+alias: akuru i
 common options: [-h|--http-mode|-ipfs|--ipfs-mode]
 ```
 
