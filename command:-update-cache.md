@@ -1,11 +1,11 @@
-# `fontlet-update-cache`
+# `akuru-update-cache`
 
 Update/reset the font cache.
 
 ## SYNOPSIS
 
 ```
-fontlet update-cache
+akuru update-cache
 ```
 
 ## DESCRIPTION
